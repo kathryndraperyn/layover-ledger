@@ -1,10 +1,10 @@
 {
-  "last_checked_at": "2027-01-02T06:11:21Z",
+  "last_checked_at": "2027-01-02T13:43:03Z",
   "providers": [
     {
       "name": "Southwest Airlines",
       "source_url": "https://www.southwest.com/special-offers/flight-deals/",
-      "checked_at": "2027-01-02T06:11:21Z",
+      "checked_at": "2027-01-02T13:43:03Z",
       "offers_found": 15,
       "read_mode": "rendered with headless Chrome",
       "status": "checked; 15 priced offers read from 1 page(s)"
@@ -12,7 +12,7 @@
     {
       "name": "American Airlines",
       "source_url": "https://www.aa.com/en-us/round-trip-deals",
-      "checked_at": "2027-01-02T06:11:21Z",
+      "checked_at": "2027-01-02T13:43:03Z",
       "offers_found": 24,
       "read_mode": "rendered with headless Chrome",
       "status": "checked; 24 priced offers read from 1 page(s)"
@@ -20,7 +20,7 @@
     {
       "name": "Carnival Cruise Line",
       "source_url": "https://www.carnival.com/cruise-deals",
-      "checked_at": "2027-01-02T06:11:21Z",
+      "checked_at": "2027-01-02T13:43:03Z",
       "offers_found": 7,
       "read_mode": "rendered with headless Chrome",
       "status": "checked; 7 priced offers read from 1 page(s)"
@@ -29,12 +29,12 @@
   "offers": [
     {
       "provider": "American Airlines",
-      "title": "Chicago ORD to Cancun CUN 03/09/27 - 03/16/27",
+      "title": "Chicago ORD to Cancun CUN 03/01/27 - 03/08/27",
       "price": "406",
       "currency": "USD",
       "offer_url": "https://www.aa.com/en-us/round-trip-deals",
       "source_url": "https://www.aa.com/en-us/round-trip-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "$406 * Fare subject to changes",
       "description": "Round trip Economy"
@@ -46,77 +46,77 @@
       "currency": "USD",
       "offer_url": "https://www.aa.com/en-us/round-trip-deals",
       "source_url": "https://www.aa.com/en-us/round-trip-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "$158 * Fare subject to changes",
       "description": "Round trip Economy"
     },
     {
       "provider": "American Airlines",
-      "title": "Chicago ORD to Orlando MCO 02/09/27 - 02/16/27",
+      "title": "Chicago ORD to Orlando MCO 02/23/27 - 03/02/27",
       "price": "304",
       "currency": "USD",
       "offer_url": "https://www.aa.com/en-us/round-trip-deals",
       "source_url": "https://www.aa.com/en-us/round-trip-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "$304 * Fare subject to changes",
       "description": "Round trip Economy"
     },
     {
       "provider": "American Airlines",
-      "title": "Chicago ORD to Tampa TPA 02/16/27 - 02/23/27",
+      "title": "Chicago ORD to Tampa TPA 03/30/27 - 04/06/27",
       "price": "322",
       "currency": "USD",
       "offer_url": "https://www.aa.com/en-us/round-trip-deals",
       "source_url": "https://www.aa.com/en-us/round-trip-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "$322 * Fare subject to changes",
       "description": "Round trip Economy"
     },
     {
       "provider": "American Airlines",
-      "title": "Dallas (DFW) Las Vegas (LAS) Round trip Economy 02/19/27 - 02/23/27",
-      "price": "178",
+      "title": "Dallas (DFW) Los Angeles (LAX) Round trip Economy 02/06/27 - 02/13/27",
+      "price": "238",
       "currency": "USD",
       "offer_url": "https://www.aa.com/en-us/round-trip-deals",
       "source_url": "https://www.aa.com/en-us/round-trip-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
-      "evidence": "$178 * Fare subject to changes"
+      "evidence": "$238 * Fare subject to changes"
     },
     {
       "provider": "American Airlines",
-      "title": "Dallas (DFW) Miami (MIA) Round trip Economy 02/05/27 - 02/08/27",
+      "title": "Dallas (DFW) Orlando (MCO) Round trip Economy 02/16/27 - 02/23/27",
       "price": "158",
       "currency": "USD",
       "offer_url": "https://www.aa.com/en-us/round-trip-deals",
       "source_url": "https://www.aa.com/en-us/round-trip-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "$158 * Fare subject to changes"
     },
     {
       "provider": "American Airlines",
-      "title": "Dallas DFW to Auckland AKL 02/01/27 - 02/08/27",
+      "title": "Dallas DFW to Auckland AKL 01/20/27 - 01/27/27",
       "price": "1,492",
       "currency": "USD",
       "offer_url": "https://www.aa.com/en-us/round-trip-deals",
       "source_url": "https://www.aa.com/en-us/round-trip-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "$1,492 * Fare subject to changes",
       "description": "Round trip Economy"
     },
     {
       "provider": "American Airlines",
-      "title": "Dallas DFW to Cancun CUN 01/19/27 - 01/26/27",
+      "title": "Dallas DFW to Cancun CUN 02/02/27 - 02/09/27",
       "price": "476",
       "currency": "USD",
       "offer_url": "https://www.aa.com/en-us/round-trip-deals",
       "source_url": "https://www.aa.com/en-us/round-trip-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "$476 * Fare subject to changes",
       "description": "Round trip Economy"
@@ -128,7 +128,7 @@
       "currency": "USD",
       "offer_url": "https://www.aa.com/en-us/round-trip-deals",
       "source_url": "https://www.aa.com/en-us/round-trip-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "$158 * Fare subject to changes",
       "description": "Round trip Economy"
@@ -140,31 +140,31 @@
       "currency": "USD",
       "offer_url": "https://www.aa.com/en-us/round-trip-deals",
       "source_url": "https://www.aa.com/en-us/round-trip-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "$158 * Fare subject to changes",
       "description": "Round trip Economy"
     },
     {
       "provider": "American Airlines",
-      "title": "Dallas DFW to Pensacola PNS 02/02/27 - 02/09/27",
+      "title": "Dallas DFW to Pensacola PNS 03/16/27 - 03/23/27",
       "price": "318",
       "currency": "USD",
       "offer_url": "https://www.aa.com/en-us/round-trip-deals",
       "source_url": "https://www.aa.com/en-us/round-trip-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "$318 * Fare subject to changes",
       "description": "Round trip Economy"
     },
     {
       "provider": "American Airlines",
-      "title": "Dallas DFW to Sydney SYD 02/03/27 - 02/10/27",
+      "title": "Dallas DFW to Sydney SYD 01/27/27 - 02/03/27",
       "price": "1,660",
       "currency": "USD",
       "offer_url": "https://www.aa.com/en-us/round-trip-deals",
       "source_url": "https://www.aa.com/en-us/round-trip-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "$1,660 * Fare subject to changes",
       "description": "Round trip Economy"
@@ -176,42 +176,31 @@
       "currency": "USD",
       "offer_url": "https://www.aa.com/en-us/round-trip-deals",
       "source_url": "https://www.aa.com/en-us/round-trip-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "$158 * Fare subject to changes",
       "description": "Round trip Economy"
     },
     {
       "provider": "American Airlines",
-      "title": "Los Angeles (LAX) New York (JFK) Round trip Economy 01/23/27 - 01/29/27",
-      "price": "298",
-      "currency": "USD",
-      "offer_url": "https://www.aa.com/en-us/round-trip-deals",
-      "source_url": "https://www.aa.com/en-us/round-trip-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
-      "price_source": "rendered-dom",
-      "evidence": "$298 * Fare subject to changes"
-    },
-    {
-      "provider": "American Airlines",
-      "title": "Los Angeles LAX to Auckland AKL 02/07/27 - 02/14/27",
+      "title": "Los Angeles LAX to Auckland AKL 01/19/27 - 01/26/27",
       "price": "762",
       "currency": "USD",
       "offer_url": "https://www.aa.com/en-us/round-trip-deals",
       "source_url": "https://www.aa.com/en-us/round-trip-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "$762 * Fare subject to changes",
       "description": "Round trip Economy"
     },
     {
       "provider": "American Airlines",
-      "title": "Los Angeles LAX to Melbourne MEL 03/08/27 - 03/15/27",
+      "title": "Los Angeles LAX to Melbourne MEL 03/03/27 - 03/10/27",
       "price": "999",
       "currency": "USD",
       "offer_url": "https://www.aa.com/en-us/round-trip-deals",
       "source_url": "https://www.aa.com/en-us/round-trip-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "$999 * Fare subject to changes",
       "description": "Round trip Economy"
@@ -223,43 +212,54 @@
       "currency": "USD",
       "offer_url": "https://www.aa.com/en-us/round-trip-deals",
       "source_url": "https://www.aa.com/en-us/round-trip-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "$1,003 * Fare subject to changes",
       "description": "Round trip Economy"
     },
     {
       "provider": "American Airlines",
-      "title": "Miami MIA to Rio de Janeiro GIG 02/16/27 - 02/23/27",
+      "title": "Miami MIA to Rio de Janeiro GIG 03/03/27 - 03/10/27",
       "price": "1,159",
       "currency": "USD",
       "offer_url": "https://www.aa.com/en-us/round-trip-deals",
       "source_url": "https://www.aa.com/en-us/round-trip-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "$1,159 * Fare subject to changes",
       "description": "Round trip Economy"
     },
     {
       "provider": "American Airlines",
-      "title": "Miami MIA to Sao Paulo GRU 03/08/27 - 03/15/27",
+      "title": "Miami MIA to Sao Paulo GRU 03/03/27 - 03/10/27",
       "price": "719",
       "currency": "USD",
       "offer_url": "https://www.aa.com/en-us/round-trip-deals",
       "source_url": "https://www.aa.com/en-us/round-trip-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "$719 * Fare subject to changes",
       "description": "Round trip Economy"
     },
     {
       "provider": "American Airlines",
-      "title": "Philadelphia (PHL) Orlando (MCO) Round trip Economy 03/10/27 - 03/16/27",
+      "title": "Philadelphia (PHL) Fort Lauderdale (FLL) Round trip Economy 01/26/27 - 02/02/27",
+      "price": "226",
+      "currency": "USD",
+      "offer_url": "https://www.aa.com/en-us/round-trip-deals",
+      "source_url": "https://www.aa.com/en-us/round-trip-deals",
+      "fetched_at": "2027-01-02T13:43:03Z",
+      "price_source": "rendered-dom",
+      "evidence": "$226 * Fare subject to changes"
+    },
+    {
+      "provider": "American Airlines",
+      "title": "Philadelphia (PHL) Orlando (MCO) Round trip Economy 03/09/27 - 03/16/27",
       "price": "258",
       "currency": "USD",
       "offer_url": "https://www.aa.com/en-us/round-trip-deals",
       "source_url": "https://www.aa.com/en-us/round-trip-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "$258 * Fare subject to changes"
     },
@@ -270,7 +270,7 @@
       "currency": "USD",
       "offer_url": "https://www.aa.com/en-us/round-trip-deals",
       "source_url": "https://www.aa.com/en-us/round-trip-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "$391 * Fare subject to changes",
       "description": "Round trip Economy"
@@ -282,31 +282,31 @@
       "currency": "USD",
       "offer_url": "https://www.aa.com/en-us/round-trip-deals",
       "source_url": "https://www.aa.com/en-us/round-trip-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "$188 * Fare subject to changes",
       "description": "Round trip Economy"
     },
     {
       "provider": "American Airlines",
-      "title": "Philadelphia PHL to Orlando MCO 02/20/27 - 02/23/27",
-      "price": "200",
+      "title": "Philadelphia PHL to Orlando MCO 01/23/27 - 01/25/27",
+      "price": "224",
       "currency": "USD",
       "offer_url": "https://www.aa.com/en-us/round-trip-deals",
       "source_url": "https://www.aa.com/en-us/round-trip-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
-      "evidence": "$200 * Fare subject to changes",
+      "evidence": "$224 * Fare subject to changes",
       "description": "Round trip Economy"
     },
     {
       "provider": "American Airlines",
-      "title": "Philadelphia PHL to Tampa TPA 02/02/27 - 02/09/27",
+      "title": "Philadelphia PHL to Tampa TPA 02/06/27 - 02/13/27",
       "price": "200",
       "currency": "USD",
       "offer_url": "https://www.aa.com/en-us/round-trip-deals",
       "source_url": "https://www.aa.com/en-us/round-trip-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "$200 * Fare subject to changes",
       "description": "Round trip Economy"
@@ -318,20 +318,20 @@
       "currency": "USD",
       "offer_url": "https://www.carnival.com/cruise-search?icid=icp_ccl_packgosale_010127_deals&rateCodes=PUG&cruisedeals=packgosale&sort=fromprice&showBest=true&pagenumber=1&pagesize=8",
       "source_url": "https://www.carnival.com/cruise-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "$217 *"
     },
     {
       "provider": "Carnival Cruise Line",
       "title": "A Toast To Great Rates Sale",
-      "price": "222",
+      "price": "252",
       "currency": "USD",
       "offer_url": "https://www.carnival.com/cruise-search?icid=icp_ccl_onboardcreditsale_122926_deals&rateCodes=OS5&cruisedeals=onboardcreditsale&sort=fromprice&showBest=true&pagenumber=1&pagesize=8",
       "source_url": "https://www.carnival.com/cruise-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
-      "evidence": "$222 *"
+      "evidence": "$252 *"
     },
     {
       "provider": "Carnival Cruise Line",
@@ -340,7 +340,7 @@
       "currency": "USD",
       "offer_url": "https://www.carnival.com/cruise-search?icid=icp_ccl_tournament_110722_deals&rateCodes=PZC&cruisedeals=pzc&sort=fromprice&showBest=true&pagenumber=1&pagesize=8",
       "source_url": "https://www.carnival.com/cruise-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "$1,093 *"
     },
@@ -351,7 +351,7 @@
       "currency": "USD",
       "offer_url": "https://www.carnival.com/cruise-search?icid=icp_ccl_earlysaversale_122926_deals&rateCodes=OJS&cruisedeals=earlysaversale&sort=fromprice&showBest=true&pagenumber=1&pagesize=8",
       "source_url": "https://www.carnival.com/cruise-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "$235 *"
     },
@@ -362,20 +362,20 @@
       "currency": "USD",
       "offer_url": "https://www.carnival.com/cruise-search?icid=icp_ccl_packgosale_010127_deals&rateCodes=PUG&cruisedeals=packgosale&sort=fromprice&showBest=true&pagenumber=1&pagesize=8",
       "source_url": "https://www.carnival.com/cruise-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "$217 *"
     },
     {
       "provider": "Carnival Cruise Line",
       "title": "Select A Toast To Great Rates Sale for comparison",
-      "price": "222",
+      "price": "252",
       "currency": "USD",
       "offer_url": "https://www.carnival.com/cruise-search?icid=icp_ccl_onboardcreditsale_122926_deals&rateCodes=OS5&cruisedeals=onboardcreditsale&sort=fromprice&showBest=true&pagenumber=1&pagesize=8",
       "source_url": "https://www.carnival.com/cruise-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
-      "evidence": "$222 *"
+      "evidence": "$252 *"
     },
     {
       "provider": "Carnival Cruise Line",
@@ -384,7 +384,7 @@
       "currency": "USD",
       "offer_url": "https://www.carnival.com/cruise-search?icid=icp_ccl_tournament_110722_deals&rateCodes=PZC&cruisedeals=pzc&sort=fromprice&showBest=true&pagenumber=1&pagesize=8",
       "source_url": "https://www.carnival.com/cruise-deals",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "$1,093 *"
     },
@@ -395,7 +395,7 @@
       "currency": "USD",
       "offer_url": "https://www.southwest.com/special-offers/flight-deals/",
       "source_url": "https://www.southwest.com/special-offers/flight-deals/",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "one-way starting at $302"
     },
@@ -406,7 +406,7 @@
       "currency": "USD",
       "offer_url": "https://www.southwest.com/special-offers/flight-deals/",
       "source_url": "https://www.southwest.com/special-offers/flight-deals/",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "one-way starting at $199"
     },
@@ -417,7 +417,7 @@
       "currency": "USD",
       "offer_url": "https://www.southwest.com/special-offers/flight-deals/",
       "source_url": "https://www.southwest.com/special-offers/flight-deals/",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "one-way starting at $139"
     },
@@ -428,18 +428,18 @@
       "currency": "USD",
       "offer_url": "https://www.southwest.com/special-offers/flight-deals/",
       "source_url": "https://www.southwest.com/special-offers/flight-deals/",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "one-way starting at $146"
     },
     {
       "provider": "Southwest Airlines",
-      "title": "Fort Myers, FL, departing 4/14",
+      "title": "Fort Myers, FL, departing 3/02",
       "price": "195",
       "currency": "USD",
       "offer_url": "https://www.southwest.com/special-offers/flight-deals/",
       "source_url": "https://www.southwest.com/special-offers/flight-deals/",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "one-way starting at $195"
     },
@@ -450,7 +450,7 @@
       "currency": "USD",
       "offer_url": "https://www.southwest.com/special-offers/flight-deals/",
       "source_url": "https://www.southwest.com/special-offers/flight-deals/",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "one-way starting at $186"
     },
@@ -461,7 +461,7 @@
       "currency": "USD",
       "offer_url": "https://www.southwest.com/special-offers/flight-deals/",
       "source_url": "https://www.southwest.com/special-offers/flight-deals/",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "one-way starting at $139"
     },
@@ -472,7 +472,7 @@
       "currency": "USD",
       "offer_url": "https://www.southwest.com/special-offers/flight-deals/",
       "source_url": "https://www.southwest.com/special-offers/flight-deals/",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "one-way starting at $79"
     },
@@ -483,7 +483,7 @@
       "currency": "USD",
       "offer_url": "https://www.southwest.com/special-offers/flight-deals/",
       "source_url": "https://www.southwest.com/special-offers/flight-deals/",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "one-way starting at $173"
     },
@@ -494,7 +494,7 @@
       "currency": "USD",
       "offer_url": "https://www.southwest.com/special-offers/flight-deals/",
       "source_url": "https://www.southwest.com/special-offers/flight-deals/",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "one-way starting at $187"
     },
@@ -505,7 +505,7 @@
       "currency": "USD",
       "offer_url": "https://www.southwest.com/special-offers/flight-deals/",
       "source_url": "https://www.southwest.com/special-offers/flight-deals/",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "one-way starting at $129"
     },
@@ -516,7 +516,7 @@
       "currency": "USD",
       "offer_url": "https://www.southwest.com/special-offers/flight-deals/",
       "source_url": "https://www.southwest.com/special-offers/flight-deals/",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "one-way starting at $173"
     },
@@ -527,7 +527,7 @@
       "currency": "USD",
       "offer_url": "https://www.southwest.com/special-offers/flight-deals/",
       "source_url": "https://www.southwest.com/special-offers/flight-deals/",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "one-way starting at $194"
     },
@@ -538,7 +538,7 @@
       "currency": "USD",
       "offer_url": "https://www.southwest.com/special-offers/flight-deals/",
       "source_url": "https://www.southwest.com/special-offers/flight-deals/",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "one-way starting at $146"
     },
@@ -549,7 +549,7 @@
       "currency": "USD",
       "offer_url": "https://www.southwest.com/special-offers/flight-deals/",
       "source_url": "https://www.southwest.com/special-offers/flight-deals/",
-      "fetched_at": "2027-01-02T06:11:21Z",
+      "fetched_at": "2027-01-02T13:43:03Z",
       "price_source": "rendered-dom",
       "evidence": "one-way starting at $140"
     }
